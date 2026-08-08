@@ -1,4 +1,4 @@
-package tightCoupling;
+package in.srihari.tightCoupling;
 
 public class ApplicationMain {
     public static void main(String[] args) {

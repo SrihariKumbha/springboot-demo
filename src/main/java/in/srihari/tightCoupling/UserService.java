@@ -1,4 +1,4 @@
-package tightCoupling;
+package in.srihari.tightCoupling;
 
 public class UserService {
     private final NotificationService notificationService=new NotificationService();

@@ -1,5 +1,8 @@
-package looseCoupling;
+package in.srihari.looseCoupling;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class EmailNotificastionImpl implements NotificationAdapter{
     @Override
     public void sendNotification(String message) {

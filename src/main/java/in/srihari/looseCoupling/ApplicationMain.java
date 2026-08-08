@@ -1,4 +1,4 @@
-package looseCoupling;
+package in.srihari.looseCoupling;
 
 public class ApplicationMain {
     public static void main(String[] args) {
@@ -30,5 +30,8 @@ public class ApplicationMain {
         UserService userService2 = new UserService();
         userService2.setNotificationAdapter(new EmailNotificastionImpl());
         userService2.notifyUsers(message);
+
+
+
     }
 }
