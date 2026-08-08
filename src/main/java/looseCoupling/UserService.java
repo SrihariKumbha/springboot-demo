@@ -2,13 +2,20 @@ package looseCoupling;
 
 public class UserService {
 
-    private final NotificationAdapter notificationAdapter;
+    public NotificationAdapter notificationAdapter;
 
     public UserService(NotificationAdapter notificationAdapter) {
         this.notificationAdapter = notificationAdapter;
     }
 
+    public void setNotificationAdapter(NotificationAdapter notificationAdapter) {
+        this.notificationAdapter = notificationAdapter;
+    }
+
     public void notifyUsers(String message) {
         notificationAdapter.sendNotification(message);
+    }
+
+    public UserService() {
     }
 }
